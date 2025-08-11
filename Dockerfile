@@ -4,9 +4,8 @@
 ARG APP_BINARY
 
 # 2. Використовуємо легкий базовий образ Alpine
-#FROM alpine
+#FROM quay.io 
 FROM quay.io/projectquay/golang
-#FROM quay.io/quay/golang-builder:latest
 
 # 3. Встановлюємо робочу директорію в контейнері
 WORKDIR /app
