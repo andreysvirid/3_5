@@ -1,7 +1,9 @@
 APP_NAME := app
 VERSION := latest
 DOCKER_REGISTRY := registry.gitlab.com/andreysvirid_group1/andreysvirid_project1
-IMAGE_TAG := $(DOCKER_REGISTRY)/$(APP_NAME):$(VERSION)
+#IMAGE_TAG := $(DOCKER_REGISTRY)/$(APP_NAME):$(VERSION)
+IMAGE_TAG := $(APP_NAME):$(VERSION)
+
 
 BIN_DIR := bin
 SRC_FILE := main.go

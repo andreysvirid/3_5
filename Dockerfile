@@ -4,8 +4,10 @@
 ARG APP_BINARY
 
 # 2. Використовуємо легкий базовий образ Alpine
-#FROM quay.io 
-FROM quay.io/projectquay/golang
+#FROM alpine
+#FROM quay.io/projectquay/golang
+FROM alpine
+#FROM quay.io/quay/golang-builder:latest
 
 # 3. Встановлюємо робочу директорію в контейнері
 WORKDIR /app
@@ -17,4 +19,4 @@ COPY ${APP_BINARY} ./
 RUN chmod +x ./ 
 
 # 6. Команда, яка виконується при запуску контейнера (вказується повний шлях до виконуваного файлу)
-CMD ["./bin/applic"]
+CMD ["./bin/app-linux"]
